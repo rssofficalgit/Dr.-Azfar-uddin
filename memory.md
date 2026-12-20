@@ -2,7 +2,7 @@
 
 > **Project Name:** React Starter Template (Initialization Engine)  
 > **Repository Status:** Initialized & Active  
-> **Last Updated:** 2026-11-17  
+> **Last Updated:** 2026-12-20  
 
 ---
 
@@ -199,6 +199,7 @@
 
 ## 13. Change Log
 
+* **2026-12-20:** Replaced the image in the homepage About section (`src/components/home/About.tsx`) from `/about-surgery.jpeg` to `/Image-Azfar.png` (matching `src/pages/AboutPage.tsx`) with `object-top` and `bg-white` styling, updated alt text, and removed the unused `public/about-surgery.jpeg` file (source image retained in `assets/`).
 * **2026-11-17:** Added a Google Review call-to-action button to the Testimonials/Review section in `Testimonials.tsx` linking to `https://g.page/r/CfHC4w1-UQcEEAE/review`. Configured with authentic Google multicolor SVG icon, bilingual labels in `translations.ts` (*"Give Your Review on Google"* / *"গুগলে আপনার রিভিউ দিন"*), 44px+ mobile touch targets, and external tab security attributes. Verified with ESLint and production build.
 * **2026-11-17:** Added new YouTube video `eD1GJD-4KQo` (অত্যাধুনিক পদ্ধতিতে ভেরিকসিলের মাইক্রোসার্জারি) as the 1st video in both `FeaturedVideos.tsx` (Homepage Featured Videos) and `BlogPage.tsx` (Video Gallery).
 * **2026-11-17:** Updated the Microsurgery section in `translations.ts` (`microsurgeryDesc` & `microsurgeryDetails`) and `blogs.ts`:

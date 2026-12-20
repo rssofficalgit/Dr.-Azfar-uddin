@@ -25,9 +25,9 @@ export function About() {
             {/* Background shape behind image */}
             <div className="absolute inset-4 bg-amber-400/20 rounded-[2.5rem] transform -rotate-3 transition-transform duration-500 hover:rotate-0"></div>
             <img 
-              src="/about-surgery.jpeg" 
-              alt="Prof. Dr. Azfar Uddin Shaikh performing surgery" 
-              className="relative z-10 w-full h-[400px] lg:h-full object-cover rounded-[2rem] shadow-[0_20px_40px_rgba(0,0,0,0.15)]"
+              src="/Image-Azfar.png" 
+              alt="Prof. Dr. Azfar Uddin Shaikh" 
+              className="relative z-10 w-full h-[400px] lg:h-full object-cover object-top bg-white rounded-[2rem] shadow-[0_20px_40px_rgba(0,0,0,0.15)]"
             />
             {/* Floating Experience Badge */}
             <div className="absolute -bottom-6 -right-6 lg:-right-8 bg-white p-5 rounded-2xl shadow-xl flex items-center gap-4 z-20 border border-slate-100 animate-bounce-slow">
